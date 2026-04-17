@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loving Homes | Luxury Pet Sanctuary</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Internal styles to ensure high contrast for the requested areas */
+        .dark-text { color: #222 !important; }
+        .bold-label { color: #000 !important; font-weight: 700 !important; }
+    </style>
+</head>
+<body>
+    <header class="main-header">
+        <nav class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-icon">🐾</span> Loving Homes
+                </a>
+            </div>
+            <div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-cta">
+                <a href="contact.html" class="btn-primary-sm">Book Now</a>
+            </div>
+        </nav>
+    </header>
+
+<main class="contact-page">
+    <section class="amenities-section" style="background: var(--secondary-gold); padding: 60px 20px;">
+        <div class="amenities-header">
+            <h1>Visit Our Sanctuary</h1>
+            <p>Experience the Loving Homes difference firsthand. Join us for a guided tour of our five-star amenities in the heart of Hong Kong.</p>
+            <div class="hero-btns" style="margin-top: 20px;">
+                <a href="#booking-form" class="btn-primary" style="background: white; color: black; border: none;">Schedule a Tour</a>
+                <a href="#booking-form" class="btn-primary">Book Your Stay</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="whisker-stories">
+        <div class="story-row">
+            <div class="story-text" style="flex: 1.5;">
+                <div class="section-label">Tailored Hospitality</div>
+                <h2>Begin Your Best Friend's Luxury Journey</h2>
+                <p>Whether it's for a weekend getaway or an extended luxury stay, we provide the highest standard of care in our Hong Kong sanctuary.</p>
+
+                <div class="price-card" id="booking-form" style="text-align: left; padding: 40px; width: 100%;">
+                    <h3>Request Your Tailored Quote</h3>
+                    <p style="font-size: 0.9rem; color: #333;">Tell us about your companion and your specific needs. We customize every stay for maximum comfort.</p>
+                    
+                    <form action="#" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div class="form-group">
+                            <label class="bold-label">First Name</label>
+                            <input type="text" placeholder="John" style="width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #bbb; margin-top: 5px;">
+                        </div>
+                        <div class="form-group">
+                            <label class="bold-label">Last Name</label>
+                            <input type="text" placeholder="Doe" style="width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #bbb; margin-top: 5px;">
+                        </div>
+
+                        <div class="form-group" style="grid-column: span 2;">
+                            <label class="bold-label">Email Address</label>
+                            <input type="email" placeholder="john@example.com" style="width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #bbb; margin-top: 5px;">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="bold-label">Pet Type & Breed</label>
+                            <input type="text" placeholder="e.g. Golden Retriever" style="width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #bbb; margin-top: 5px;">
+                        </div>
+                        <div class="form-group">
+                            <label class="bold-label">Select Your Plan</label>
+                            <select style="width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #bbb; margin-top: 5px;">
+                                <option>Premium Suite ($145/night)</option>
+                                <option>Classic Stay ($95/night)</option>
+                                <option>Day Stay ($65/night)</option>
+                                <option>Custom Package</option>
+                                <option>Schedule a Tour Only</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="bold-label">Desired Check-In</label>
+                            <input type="date" style="width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #bbb; margin-top: 5px;">
+                        </div>
+                        <div class="form-group">
+                            <label class="bold-label">Duration (Nights)</label>
+                            <input type="number" placeholder="e.g. 7" style="width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #bbb; margin-top: 5px;">
+                        </div>
+
+                        <div class="form-group" style="grid-column: span 2; display: flex; gap: 20px; background: #fff8f8; padding: 15px; border-radius: 10px; border: 1px solid #ffe0e0;">
+                            <label style="display: flex; align-items: center; gap: 8px; font-size: 0.9rem; color: #000; font-weight: 600;">
+                                <input type="checkbox"> Chauffeur Service Needed?
+                            </label>
+                            <label style="display: flex; align-items: center; gap: 8px; font-size: 0.9rem; color: #000; font-weight: 600;">
+                                <input type="checkbox"> Has Medical Conditions?
+                            </label>
+                        </div>
+
+                        <div class="form-group" style="grid-column: span 2;">
+                            <label class="bold-label">Special Requirements (Diet, Allergies, Temperament)</label>
+                            <span style="display: block; font-size: 0.8rem; color: #444; margin-bottom: 5px;">Tell us everything we need to know to make your pet's stay perfect...</span>
+                            <textarea rows="4" style="width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #bbb; font-family: var(--body-font);"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary" style="grid-column: span 2; width: 100%; cursor: pointer;">Request Quote & Check Availability</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="story-text" style="flex: 0.7;">
+                <div class="price-card" style="padding: 30px; margin-bottom: 20px; background: #fffaf0; border: 1px solid #f0e6d2;">
+                    <div class="section-label" style="font-size: 0.7rem; color: #d94111;">Concierge</div>
+                    <h3 style="font-size: 1.2rem; color: #000;">Instant Assistance</h3>
+                    <p style="font-size: 0.85rem; color: #222; font-weight: 500;">Need a quick answer? Our luxury concierge is available via WhatsApp 24/7.</p>
+                    <a href="#" class="btn-outline" style="font-size: 0.8rem; padding: 10px 20px; border-color: #d94111; color: #d94111;">Chat on WhatsApp</a>
+                </div>
+
+                <div class="price-card" style="padding: 30px; text-align: left; border: 1px solid #eee;">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 15px; color: #000;">The Sanctuary Location</h3>
+                    
+                    <div style="margin-bottom: 15px;">
+                        <p style="font-size: 0.85rem; margin: 0; font-weight: 700; color: #000;">Our Address</p>
+                        <p style="font-size: 0.85rem; color: #222; font-weight: 500;">123 Luxury Paws Way, Beverly Hills (HK Branch)</p>
+                    </div>
+                    
+                    <div style="margin-bottom: 15px;">
+                        <p style="font-size: 0.85rem; margin: 0; font-weight: 700; color: #000;">Viewing Hours</p>
+                        <p style="font-size: 0.85rem; color: #222; font-weight: 500;">Mon - Fri: 9:00 AM - 6:00 PM<br>Sat: 10:00 AM - 4:00 PM</p>
+                    </div>
+                    
+                    <div>
+                        <p style="font-size: 0.85rem; margin: 0; font-weight: 700; color: #000;">Direct Line</p>
+                        <p style="font-size: 0.85rem; color: #222; font-weight: 600;">+1 (555) PET-STAY</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="value-bar">
+        <div class="value-item" style="padding: 20px;">
+            <div class="icon-circle">🏠</div>
+            <h4 style="color: #000;">Elite Accommodations</h4>
+            <p style="font-size: 0.8rem; color: #222;">Spacious private suites with climate control and premium bedding.</p>
+        </div>
+        <div class="value-item" style="padding: 20px;">
+            <div class="icon-circle">🩺</div>
+            <h4 style="color: #000;">24/7 Professional Care</h4>
+            <p style="font-size: 0.8rem; color: #222;">Expert caregivers and on-call veterinary support around the clock.</p>
+        </div>
+        <div class="value-item" style="padding: 20px;">
+            <div class="icon-circle">🛡️</div>
+            <h4 style="color: #000;">Secure Location</h4>
+            <p style="font-size: 0.8rem; color: #222;">State-of-the-art security in the heart of the sanctuary grounds.</p>
+        </div>
+    </section>
+</main>
+  
+<footer class="main-footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <div class="footer-logo">🐾 Loving Homes</div>
+      <p>Redefining pet hospitality with bespoke care and five-star amenities for your most loyal companions.</p>
+      <div class="social-icons">
+        <span>📸</span> <span>📘</span> <span>📩</span>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <p>📍 123 Luxury Paws Way, Beverly Hills</p>
+      <p>📞 +1 (555) PET-STAY</p>
+      <p>💬 WhatsApp Support Available</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Newsletter</h4>
+      <p>Join our elite circle for seasonal offers.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your email">
+        <button type="submit">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Loving Homes. All rights reserved. Designed for the discerning pet.</p>
+  </div>
+</footer>
+
+</body>
+</html>
